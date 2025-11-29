@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Kerala Food Trends Explorer",
+  "description": "Discover the latest viral food trends in Kerala using AI-powered search, map grounding, and visual analysis.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
